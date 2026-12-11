@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Search</title>
+</head>
+<body>
+    <h1>User Search</h1>
+
+    <form method="GET">
+        <input type="text" name="q" value="{{ query }}" placeholder="Search username">
+        <button type="submit">Search</button>
+    </form>
+
+    <h2>Results</h2>
+
+    <ul>
+        {% for user in users %}
+            <li>{{ user["username"] }}</li>
+        {% else %}
+            <li>No users found.</li>
+        {% endfor %}
+    </ul>
+
+    <a href="/">Back to home</a>
+</body>
+</html>

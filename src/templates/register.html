@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration</title>
+</head>
+<body>
+    <h1>Create an Account</h1>
+
+    {% with messages = get_flashed_messages() %}
+        {% for message in messages %}
+            <p>{{ message }}</p>
+        {% endfor %}
+    {% endwith %}
+
+    <form method="POST">
+        {{ form.hidden_tag() }}
+
+        <label>Username:</label>
+        {{ form.username(required=True) }}
+
+        <br><br>
+
+        <label>Password:</label>
+        {{ form.password(required=True) }}
+
+        <br><br>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <p><a href="/">Back to home</a></p>
+    <p><a href="/login">Already have an account? Login</a></p>
+</body>
+</html>

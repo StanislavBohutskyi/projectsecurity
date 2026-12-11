@@ -1,0 +1,5 @@
+ID,Component,Vulnerability,Source,Severity,Remediation,Status
+VULN-01,Flask,Outdated Flask version 3.1.2,pip-audit,Medium,Updated Flask to version 3.1.3,Resolved
+VULN-02,filelock,Known vulnerabilities in version 4.1.0,pip-audit,Medium,Excluded from application dependencies; environment package requires separate review,Out of application scope
+VULN-03,Login form,Potential missing CSRF protection,Semgrep,Medium,Verified Flask-WTF CSRF protection and tested rejection of POST without token,False positive
+VULN-04,Registration form,Potential missing CSRF protection,Semgrep,Medium,Verified hidden CSRF token in registration form,False positive
